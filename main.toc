@@ -15,8 +15,8 @@
 \contentsline {chapter}{HALAMAN PERSEMBAHAN}{viii}{chapter*.7}%
 \contentsline {chapter}{KATA PENGANTAR}{ix}{chapter*.8}%
 \contentsline {chapter}{DAFTAR ISI}{x}{Item.14}%
-\contentsline {chapter}{DAFTAR GAMBAR}{x}{section*.16}%
-\contentsline {chapter}{DAFTAR TABEL}{xi}{section*.18}%
+\contentsline {chapter}{DAFTAR GAMBAR}{xii}{section*.16}%
+\contentsline {chapter}{DAFTAR TABEL}{xiii}{section*.18}%
 \contentsline {chapter}{\numberline {I}PENDAHULUAN}{1}{chapter.20}%
 \contentsline {section}{\numberline {1.1}Latar Belakang}{1}{section.21}%
 \contentsline {section}{\numberline {1.2}Rumusan Masalah}{4}{section.22}%
