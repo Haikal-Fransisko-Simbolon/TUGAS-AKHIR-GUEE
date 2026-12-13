@@ -2,9 +2,9 @@
 
 \section{Penelitian Sebelumnya}
 
-Kajian mengenai fenomena kriminalitas dalam ranah statistika terapan dan sains data telah berkembang pesat melalui integrasi landasan teori kriminologi dengan metode pemodelan spasio-temporal lanjut. Secara teoritis, faktor-faktor sosio-ekonomi diposisikan sebagai determinan struktural utama dalam memahami variasi kejadian kejahatan antarwilayah. \textit{Social Disorganization Theory} mengemukakan bahwa wilayah dengan ketimpangan ekonomi dan kemiskinan yang tinggi cenderung mengalami pelemahan kontrol sosial informal dan kohesi komunitas, sehingga meningkatkan peluang terjadinya tindak pidana \cite{7}. Sejalan dengan hal tersebut, \textit{Routine Activity Theory} menekankan bahwa konvergensi dalam ruang dan waktu antara pelaku potensial (\textit{motivated offenders}), sasaran atau korban yang rentan (\textit{suitable targets}), dan ketiadaan pengawasan yang efektif (\textit{absence of capable guardians}) memicu terjadinya kejahatan, di mana konsentrasi interaksi tersebut meningkat pesat pada wilayah dengan kepadatan penduduk yang tinggi \cite{8}. Sementara itu, \textit{Anomie/Strain Theory} menggarisbawahi bahwa kesenjangan antara tujuan kesuksesan material dan keterbatasan akses struktural yang legal---seperti tingginya tingkat pengangguran terbuka---menciptakan tekanan psikososial yang mendorong individu menempuh jalur ilegal demi memenuhi kebutuhan hidup \cite{9}.
+Kajian mengenai fenomena kriminalitas dalam ranah statistika terapan dan sains data telah berkembang pesat melalui integrasi landasan teori kriminologi dengan metode pemodelan spasio-temporal lanjut. Secara teoretis, faktor-faktor sosio-ekonomi diposisikan sebagai determinan struktural utama dalam memahami variasi kejadian kejahatan antarwilayah. \textit{Social Disorganization Theory} mengemukakan bahwa wilayah dengan ketimpangan ekonomi dan kemiskinan yang tinggi cenderung mengalami pelemahan kontrol sosial informal dan kohesi komunitas, sehingga meningkatkan peluang terjadinya tindak pidana \cite{7}. Sejalan dengan hal tersebut, \textit{Routine Activity Theory} menekankan bahwa konvergensi dalam ruang dan waktu antara pelaku potensial (\textit{motivated offenders}), sasaran atau korban yang rentan (\textit{suitable targets}), dan ketiadaan pengawasan yang efektif (\textit{absence of capable guardians}) memicu terjadinya kejahatan, dengan konsentrasi interaksi yang meningkat pesat pada wilayah berkepadatan penduduk tinggi \cite{8}. Sementara itu, \textit{Anomie/Strain Theory} menggarisbawahi bahwa kesenjangan antara tujuan kesuksesan material dan keterbatasan akses struktural yang legal---seperti tingginya tingkat pengangguran terbuka---menciptakan tekanan psikososial yang mendorong individu menempuh jalur ilegal demi memenuhi kebutuhan hidup \cite{9}.
 
-Dalam konteks metodologis pemodelan data pencacahan (\textit{count data}) kriminalitas, keberadaan variabilitas ekstra atau overdispersi ($\text{Var}[Y] > E[Y]$) telah menjadi tantangan utama yang membatasi penerapan model standar Regresi Poisson. Sejumlah penelitian empiris menunjukkan bahwa Regresi Binomial Negatif mampu mengatasi defisiensi asumsi ekuidispersi tersebut secara efektif melalui penambahan parameter dispersi yang menangkap heterogenitas tak teramati \cite{11, 16, 23}. Lebih lanjut, perkembangan metodologi inferensi statistika mendorong adopsi kerangka hirarkis Bayesian, khususnya model efek spasial \textit{Besag--York--Molli\'{e}} \textup{(BYM)} yang dipadukan dengan dinamika temporal \textit{Random Walk} \cite{10, 13, 15, 24}. Keunggulan komputasional pendekatan \textit{Integrated Nested Laplace Approximation} \textup{(INLA)} dalam perangkat lunak R memungkinkan estimasi model berskala spasio-temporal dilakukan secara deterministik dengan ketelitian tinggi dan waktu komputasi yang jauh lebih efisien dibandingkan metode simulasi \textit{Markov Chain Monte Carlo} \textup{(MCMC)} \cite{14, 15}.
+Dalam konteks metodologis pemodelan data pencacahan (\textit{count data}) kriminalitas, keberadaan variabilitas ekstra atau overdispersi ($\text{Var}[Y] > E[Y]$) telah menjadi tantangan utama yang membatasi penerapan model standar Regresi Poisson. Sejumlah penelitian empiris menunjukkan bahwa Regresi Binomial Negatif mampu mengatasi defisiensi asumsi ekuidispersi tersebut secara efektif melalui penambahan parameter dispersi yang menangkap heterogenitas tak teramati \cite{11, 16, 23}. Lebih lanjut, perkembangan metodologi inferensi statistika mendorong adopsi kerangka hierarkis Bayesian, khususnya model efek spasial Besag--York--Molli\'{e} \textup{(BYM)} yang dipadukan dengan dinamika temporal \textit{Random Walk} \cite{10, 13, 15, 24}. Keunggulan komputasional pendekatan \textit{Integrated Nested Laplace Approximation} \textup{(INLA)} dalam perangkat lunak R memungkinkan estimasi model berskala spasio-temporal dilakukan secara deterministik dengan ketelitian tinggi dan waktu komputasi yang jauh lebih efisien dibandingkan metode simulasi \textit{Markov Chain Monte Carlo} \textup{(MCMC)} \cite{14, 15}.
 
 Ringkasan sintesis beberapa penelitian terdahulu yang mendasari dan memosisikan kebaruan penelitian Tugas Akhir ini disajikan pada Tabel \ref{tab:penelitian_terdahulu}.
 
@@ -14,13 +14,13 @@ Ringkasan sintesis beberapa penelitian terdahulu yang mendasari dan memosisikan 
 \caption{Ringkasan Perbandingan Penelitian Terdahulu dan Posisi Penelitian}
 \label{tab:penelitian_terdahulu}
 \noindent\resizebox{\textwidth}{!}{%
-\begin{tabular}{|p{3.0cm}|p{2.3cm}|p{3.4cm}|p{3.2cm}|p{3.6cm}|}
+\begin{tabular}{p{2.4cm} p{2.5cm} p{3.5cm} p{3.3cm} p{3.8cm}}
 \hline
-\textbf{Peneliti \& Tahun} & \textbf{Objek / Wilayah} & \textbf{Metode yang Digunakan} & \textbf{Variabel yang Dikaji} & \textbf{Posisi / Celah Penelitian Ini} \\ \hline
-Hu dkk. (2018) \cite{19} & Area Perkotaan di Tiongkok & Model Spasio-Temporal Bayesian CAR Poisson berbasis MCMC & Data kejahatan properti, penggunaan lahan, dan kepadatan penduduk & Mengabaikan overdispersi data cacah dan memiliki beban komputasi MCMC yang relatif tinggi. \\ \hline
-De Nadai dkk. (2020) \cite{20} & Beberapa Kota Metropolitan Dunia & \textit{Spatially Filtered Bayesian Negative Binomial} & Data insiden kejahatan, mobilitas penduduk, dan sosio-ekonomi & Fokus pada data berskala mikro tanpa mengintegrasikan dinamika tren temporal tahunan secara formal. \\ \hline
-Drozdowski dkk. (2023) \cite{21} & Provinsi Opole, Polandia & Model Spasio-Temporal Bayesian Poisson/NB & Data kejahatan terdaftar, faktor demografi, dan ekonomi & Menerapkan pemodelan spasio-temporal namun belum membedakan efek spasial terstruktur dan lokal tak terstruktur secara simultan. \\ \hline
-Fitriyyah \& Pramana (2025) \cite{22} & Wilayah DKI Jakarta & Pemodelan Spasial Ekonometrika Klasik (SAR/SEM) & Data kejahatan, ruang terbuka hijau, kemiskinan, dan kepadatan & Bergantung pada autokorelasi global klasik yang rentan terhadap kehadiran \textit{spatial outlier} ekstrem. \\ \hline
+\textbf{Sumber \& Tahun} & \textbf{Objek / Wilayah} & \textbf{Metode yang Digunakan} & \textbf{Variabel yang Dikaji} & \textbf{Posisi / Celah Penelitian Ini} \\ \hline
+\cite{19} (2018) & Area Perkotaan di Tiongkok & Model Spasio-Temporal Bayesian CAR Poisson berbasis MCMC & Data kejahatan properti, penggunaan lahan, dan kepadatan penduduk & Mengabaikan overdispersi data cacah dan memiliki beban komputasi MCMC yang relatif tinggi. \\
+\cite{20} (2020) & Beberapa Kota Metropolitan Dunia & \textit{Spatially Filtered Bayesian Negative Binomial} & Data insiden kejahatan, mobilitas penduduk, dan sosio-ekonomi & Fokus pada data berskala mikro tanpa mengintegrasikan dinamika tren temporal tahunan secara formal. \\
+\cite{21} (2023) & Provinsi Opole, Polandia & Model Spasio-Temporal Bayesian Poisson/NB & Data kejahatan terdaftar, faktor demografi, dan ekonomi & Menerapkan pemodelan spasio-temporal namun belum membedakan efek spasial terstruktur dan lokal tak terstruktur secara simultan. \\
+\cite{22} (2025) & Wilayah DKI Jakarta & Pemodelan Spasial Ekonometrika Klasik (SAR/SEM) & Data kejahatan, ruang terbuka hijau, kemiskinan, dan kepadatan & Bergantung pada autokorelasi global klasik yang rentan terhadap kehadiran \textit{spatial outlier} ekstrem. \\ \hline
 \textbf{Penelitian Ini (2026)} & \textbf{15 Kabupaten/Kota di Provinsi Lampung (2020--2024)} & \textbf{Pemodelan Bayesian Binomial Negatif BYM--RW1 berbasis R-INLA} & \textbf{Jumlah kejahatan ($Y$), Kemiskinan ($X_1$), Pengangguran ($X_2$), Kepadatan ($Z_{\ln(X_3)}$)} & \textbf{Mengintegrasikan penanganan overdispersi berat, dekomposisi efek spasial BYM, tren temporal RW1, serta efisiensi estimasi via INLA pada data panel regional.} \\ \hline
 \end{tabular}%
 }
@@ -34,40 +34,46 @@ Fitriyyah \& Pramana (2025) \cite{22} & Wilayah DKI Jakarta & Pemodelan Spasial 
 Pada data spasio-temporal, penyajian deskriptif diperluas melalui representasi visual berupa pemetaan tematik (\textit{choropleth map}) dan plot deret waktu multivariat. Peta tematik membagi unit observasi geografis ke dalam gradasi warna berdasarkan kuantil atau interval nilai peubah amatan, yang berfungsi mendeteksi disparitas spasial serta mengidentifikasi kehadiran amatan ekstrem lokal (\textit{spatial outlier}) \cite{16}. Sementara itu, plot deret waktu antarwilayah digunakan untuk mengevaluasi konsistensi fluktuasi data antartahun guna mendeteksi tren temporal bersama (\textit{common temporal trend}).
 
 \subsection{Overdispersi}
-Dalam pemodelan data pencacahan, asumsi dasar yang mendasari distribusi Poisson adalah ekuidispersi (\textit{equidispersion}), yaitu kondisi teoretis di mana nilai varians dari variabel respon bernilai sama dengan nilai ekspektasinya:
+Dalam pemodelan data pencacahan, asumsi dasar yang mendasari distribusi Poisson adalah ekuidispersi (\textit{equidispersion}), yaitu kondisi teoretis ketika nilai varians dari variabel respons bernilai sama dengan nilai ekspektasinya seperti ditunjukkan pada Persamaan \eqref{eq:ekuidispersi}:
 \begin{equation}
+\label{eq:ekuidispersi}
 \text{Var}[Y] = E[Y] = \mu
 \end{equation}
-Namun, pada data empiris fenomena sosial agregat, asumsi ini kerap dilanggar akibat timbulnya overdispersi (\textit{overdispersion}), yakni kondisi di mana varians data jauh melampaui rata-ratanya:
+Namun, pada data empiris fenomena sosial agregat, asumsi ini kerap dilanggar akibat timbulnya overdispersi (\textit{overdispersion}), yakni kondisi ketika varians data jauh melampaui rata-ratanya sebagaimana dirumuskan pada Persamaan \eqref{eq:overdispersi}:
 \begin{equation}
+\label{eq:overdispersi}
 \text{Var}[Y] > E[Y]
 \end{equation}
-Overdispersi pada umumnya dipicu oleh adanya heterogenitas antarindividu atau antarwilayah yang tidak teramati (\textit{unobserved heterogeneity}), pengelompokan spasial (\textit{spatial clustering}), serta korelasi positif antarkejadian \cite{11, 16}. 
+Overdispersi pada umumnya dipicu oleh adanya heterogenitas antarindividu atau antarwilayah yang tidak teramati (\textit{unobserved heterogeneity}), pengelompokan spasial (\textit{spatial clustering}), serta korelasi positif antarkejadian \cite{11, 16}.
 
-Indikasi awal overdispersi dapat dievaluasi secara sederhana melalui rasio varians terhadap rata-rata sampel:
+Indikasi awal overdispersi dapat dievaluasi secara sederhana melalui rasio varians terhadap rata-rata sampel pada Persamaan \eqref{eq:rasio_sampel}:
 \begin{equation}
+\label{eq:rasio_sampel}
 \text{Rasio Dispersi Sampel} = \frac{s_Y^2}{\bar{Y}}
 \end{equation}
-Apabila rasio tersebut bernilai jauh lebih besar dari satu ($s_Y^2 / \bar{Y} \gg 1$), data terindikasi kuat mengalami overdispersi. Pengujian formal pada model linear tergeneralisasi (\textit{Generalized Linear Model} / GLM) Poisson dilakukan melalui evaluasi statistik \textit{Deviance} ($D$) terhadap derajat bebasnya (\textit{degrees of freedom} / $df$):
+Apabila rasio tersebut bernilai jauh lebih besar dari satu ($s_Y^2 / \bar{Y} \gg 1$), data terindikasi kuat mengalami overdispersi. Pengujian formal pada model linear tergeneralisasi (\textit{Generalized Linear Model} / GLM) Poisson dilakukan melalui evaluasi statistik \textit{Deviance} ($D$) terhadap derajat bebasnya (\textit{degrees of freedom} / $df$) pada Persamaan \eqref{eq:phi_glm}:
 \begin{equation}
+\label{eq:phi_glm}
 \phi = \frac{D}{df} = \frac{2 \sum_{i=1}^{N} \sum_{t=1}^{T} \left[ y_{it} \ln\left(\frac{y_{it}}{\hat{\mu}_{it}}\right) - (y_{it} - \hat{\mu}_{it}) \right]}{n - p}
 \end{equation}
 dengan $n = N \times T$ adalah jumlah total amatan dan $p$ adalah jumlah parameter terestimasi. Nilai rasio dispersi $\phi \gg 1$ mengindikasikan ketidakcukupan model Poisson standar dalam menyerap variabilitas data, sehingga memerlukan model yang mengakomodasi parameter dispersi ekstra.
 
-\subsection{Multikolinieritas}
-Multikolinieritas merupakan kondisi terjadinya korelasi linear yang kuat antarvariabel independen dalam suatu persamaan regresi multivariat. Keberadaan multikolinieritas tidak membiaskan estimasi parameter, namun mengakibatkan varians dan galat standar (\textit{standard error}) dari koefisien regresi melambung tinggi. Akibatnya, pendugaan parameter menjadi tidak stabil, selang kepercayaan atau selang kredibel menjadi sangat lebar, dan interpretasi pengaruh parsial variabel prediktor menjadi rancu \cite{10, 16}.
+\subsection{Multikolinearitas}
+Multikolinearitas merupakan kondisi terjadinya korelasi linear yang kuat antarvariabel independen dalam suatu persamaan regresi multivariat. Keberadaan multikolinearitas tidak membiaskan estimasi parameter, namun mengakibatkan varians dan galat standar (\textit{standard error}) dari koefisien regresi melambung tinggi. Akibatnya, pendugaan parameter menjadi tidak stabil, selang kepercayaan atau selang kredibel menjadi sangat lebar, dan interpretasi pengaruh parsial variabel prediktor menjadi rancu \cite{10, 16}.
 
-Untuk mendeteksi keberadaan multikolinieritas antarvariabel prediktor ($X_1, X_2, Z_{\ln(X_3)}$), instrumen diagnostik yang umum digunakan adalah faktor inflasi varians (\textit{Variance Inflation Factor} / VIF). Nilai VIF untuk variabel prediktor ke-$j$ dirumuskan sebagai:
+Untuk mendeteksi keberadaan multikolinearitas antarvariabel prediktor ($X_1, X_2, Z_{\ln(X_3)}$), instrumen diagnostik yang umum digunakan adalah faktor inflasi varians (\textit{Variance Inflation Factor} / VIF) pada Persamaan \eqref{eq:vif}:
 \begin{equation}
+\label{eq:vif}
 \text{VIF}_j = \frac{1}{1 - R_j^2}
 \end{equation}
-dengan $R_j^2$ adalah koefisien determinasi yang diperoleh dari regresi variabel prediktor $X_j$ terhadap seluruh variabel prediktor lainnya. Nilai $\text{VIF}_j < 5$ atau $\text{VIF}_j < 10$ umumnya dijadikan kriteria batas bahwa multikolinieritas antarvariabel prediktor berada pada tingkat yang dapat ditoleransi.
+dengan $R_j^2$ adalah koefisien determinasi yang diperoleh dari regresi variabel prediktor $X_j$ terhadap seluruh variabel prediktor lainnya. Nilai $\text{VIF}_j < 5$ atau $\text{VIF}_j < 10$ umumnya dijadikan kriteria batas bahwa multikolinearitas antarvariabel prediktor berada pada tingkat yang dapat ditoleransi.
 
 \subsection{Autokorelasi Spasial}
 Autokorelasi spasial mengukur derajat keterikatan atau kesamaan nilai suatu variabel antarwilayah yang berdekatan secara geografis, merujuk pada Hukum Pertama Geografi Tobler bahwa entitas spasial yang berdekatan cenderung memiliki karakteristik yang lebih mirip dibandingkan entitas yang berjauhan.
 
-Struktur kedekatan geografis direpresentasikan secara formal melalui matriks pembobot spasial (\textit{spatial weight matrix}) $\mathbf{W}$ berukuran $N \times N$:
+Struktur kedekatan geografis direpresentasikan secara formal melalui matriks pembobot spasial (\textit{spatial weight matrix}) $\mathbf{W}$ berukuran $N \times N$ pada Persamaan \eqref{eq:matriks_w}:
 \begin{equation}
+\label{eq:matriks_w}
 \mathbf{W} = \begin{bmatrix}
 w_{11} & w_{12} & \cdots & w_{1N} \\
 w_{21} & w_{22} & \cdots & w_{2N} \\
@@ -75,8 +81,9 @@ w_{21} & w_{22} & \cdots & w_{2N} \\
 w_{N1} & w_{N2} & \cdots & w_{NN}
 \end{bmatrix}
 \end{equation}
-Berdasarkan kriteria persinggungan batas wilayah (\textit{contiguity}), elemen matriks $w_{ij}$ dapat dibentuk menggunakan skema \textit{Queen Contiguity} (dua wilayah dianggap bertetangga jika berbagi batas darat atau titik sudut bersama) atau \textit{Rook Contiguity} (hanya berbagi batas garis darat bersama):
+Berdasarkan kriteria persinggungan batas wilayah (\textit{contiguity}), elemen matriks $w_{ij}$ dapat dibentuk menggunakan skema \textit{Queen Contiguity} (dua wilayah dianggap bertetangga jika berbagi batas darat atau titik sudut bersama) atau \textit{Rook Contiguity} (hanya berbagi batas garis darat bersama) sebagaimana Persamaan \eqref{eq:queen}:
 \begin{equation}
+\label{eq:queen}
 w_{ij} = \begin{cases}
 1, & \text{jika wilayah } i \text{ dan } j \text{ bertetangga} \ (i \neq j) \\
 0, & \text{lainnya}
@@ -84,61 +91,71 @@ w_{ij} = \begin{cases}
 \end{equation}
 Matriks tersebut kemudian distandardisasi menurut baris (\textit{row-standardized}) sehingga $\sum_{j=1}^{N} w_{ij} = 1$.
 
-Pengujian autokorelasi spasial global dilakukan menggunakan indeks \textit{Global Moran's I}:
+Pengujian autokorelasi spasial global dilakukan menggunakan indeks \textit{Global Moran's I} pada Persamaan \eqref{eq:moran_i}:
 \begin{equation}
+\label{eq:moran_i}
 I = \frac{N}{S_0} \frac{\sum_{i=1}^{N} \sum_{j=1}^{N} w_{ij} (y_i - \bar{y})(y_j - \bar{y})}{\sum_{i=1}^{N} (y_i - \bar{y})^2}
 \end{equation}
-dengan $S_0 = \sum_{i=1}^{N} \sum_{j=1}^{N} w_{ij}$. Nilai ekspektasi $E[I]$ dan varians $\text{Var}[I]$ di bawah hipotesis nol ketiadaan autokorelasi spasial dirumuskan sebagai:
+dengan $y_i$ menyatakan nilai amatan wilayah ke-$i$ (baik pada tahun tertentu maupun rata-rata lintas periode), $\bar{y}$ adalah rata-rata lintas wilayah, dan $S_0 = \sum_{i=1}^{N} \sum_{j=1}^{N} w_{ij}$. Nilai ekspektasi $E[I]$ di bawah hipotesis nol ketiadaan autokorelasi spasial dirumuskan pada Persamaan \eqref{eq:exp_moran}:
 \begin{equation}
+\label{eq:exp_moran}
 E[I] = -\frac{1}{N - 1}
 \end{equation}
-Signifikansi statistik dievaluasi melalui uji $Z_{\text{score}}$:
+Signifikansi statistik dievaluasi melalui uji $Z_{\text{score}}$ pada Persamaan \eqref{eq:z_moran}:
 \begin{equation}
+\label{eq:z_moran}
 Z_I = \frac{I - E[I]}{\sqrt{\text{Var}[I]}}
 \end{equation}
-Di samping autokorelasi global, dekomposisi variabilitas spasial antardaerah dapat diukur menggunakan koefisien korelasi intrakelas (\textit{Intraclass Correlation Coefficient} / ICC):
+Di samping autokorelasi global, dekomposisi variabilitas spasial antardaerah dapat diukur menggunakan koefisien korelasi intrakelas (\textit{Intraclass Correlation Coefficient} / ICC) pada Persamaan \eqref{eq:icc}:
 \begin{equation}
+\label{eq:icc}
 \text{ICC} = \frac{\sigma_{\text{antar}}^2}{\sigma_{\text{antar}}^2 + \sigma_{\text{dalam}}^2}
 \end{equation}
 dengan $\sigma_{\text{antar}}^2$ mencerminkan variansi antarwilayah kabupaten/kota, sedangkan $\sigma_{\text{dalam}}^2$ mencerminkan variansi temporal di dalam wilayah yang sama. Nilai ICC yang tinggi menegaskan bahwa disparitas kejahatan didominasi oleh perbedaan struktural antarwilayah.
 
 \subsection{Autokorelasi Temporal}
-Pada data panel yang memuat observasi berulang antarwaktu, pengamatan pada suatu periode waktu cenderung dipengaruhi oleh kondisi pada periode waktu sebelumnya. Fenomena ini mencerminkan adanya autokorelasi temporal. Ketergantungan lag waktu dievaluasi melalui fungsi autokorelasi (\textit{Autocorrelation Function} / ACF):
+Pada data panel yang memuat observasi berulang antarwaktu, pengamatan pada suatu periode waktu cenderung dipengaruhi oleh kondisi pada periode waktu sebelumnya. Fenomena ini mencerminkan adanya autokorelasi temporal. Ketergantungan lag waktu dievaluasi melalui fungsi autokorelasi (\textit{Autocorrelation Function} / ACF) pada Persamaan \eqref{eq:acf}:
 \begin{equation}
+\label{eq:acf}
 r_k = \frac{\sum_{t=k+1}^{T} (y_t - \bar{y})(y_{t-k} - \bar{y})}{\sum_{t=1}^{T} (y_t - \bar{y})^2}
 \end{equation}
-dengan $r_k$ menyatakan korelasi serial pada lag ke-$k$. Identifikasi pola deret waktu melalui plot ACF membantu menentukan apakah komponen temporal dapat dimodelkan secara memadai melalui struktur stokastik dinamis seperti proses \textit{Random Walk}.
+dengan $r_k$ menyatakan korelasi serial pada lag ke-$k$ untuk deret pengamatan tahunan $y_t$ ($t = 1, \dots, T$). Identifikasi pola deret waktu melalui plot ACF membantu menentukan apakah komponen temporal dapat dimodelkan secara memadai melalui struktur stokastik dinamis seperti proses \textit{Random Walk}.
 
 \section{Regresi Binomial Negatif}
 
 \subsection{Distribusi Binomial Negatif}
-Regresi Binomial Negatif diturunkan secara teoretis sebagai model campuran (\textit{mixture model}) Poisson-Gamma, di mana parameter rata-rata Poisson $\mu_{it}$ diasumsikan mengandung efek acak multiplikatif $\nu_{it}$ yang berdistribusi Gamma:
+Regresi Binomial Negatif diturunkan secara teoretis sebagai model campuran (\textit{mixture model}) Poisson-Gamma, yang memformulasikan parameter rata-rata Poisson $\mu_{it}$ mengandung efek acak multiplikatif $\nu_{it}$ berdistribusi Gamma sebagaimana Persamaan \eqref{eq:nb_mix}:
 \begin{equation}
+\label{eq:nb_mix}
 Y_{it} \mid \nu_{it} \sim \text{Poisson}(\mu_{it} \nu_{it})
 \end{equation}
 dengan $\nu_{it} \sim \text{Gamma}(\theta, \theta)$ sehingga $E[\nu_{it}] = 1$ dan $\text{Var}[\nu_{it}] = 1/\theta = \alpha$. Parameter $\alpha \ge 0$ disebut sebagai parameter dispersi (\textit{dispersion parameter}).
 
-Integrasi marginal dari distribusi gabungan tersebut menghasilkan fungsi massa peluang (\textit{Probability Mass Function} / PMF) Binomial Negatif:
+Integrasi marginal dari distribusi gabungan tersebut menghasilkan fungsi massa peluang (\textit{Probability Mass Function} / PMF) Binomial Negatif pada Persamaan \eqref{eq:pmf_nb}:
 \begin{equation}
+\label{eq:pmf_nb}
 P(Y_{it} = y_{it} \mid \mu_{it}, \alpha) = \frac{\Gamma\left(y_{it} + \frac{1}{\alpha}\right)}{\Gamma(y_{it} + 1)\,\Gamma\left(\frac{1}{\alpha}\right)} \left(\frac{1}{1 + \alpha \mu_{it}}\right)^{\frac{1}{\alpha}} \left(\frac{\alpha \mu_{it}}{1 + \alpha \mu_{it}}\right)^{y_{it}}
 \end{equation}
-untuk $y_{it} = 0, 1, 2, \dots$. Momen pertama dan kedua dari distribusi ini adalah:
+untuk $y_{it} = 0, 1, 2, \dots$. Momen pertama dan kedua dari distribusi ini dirumuskan pada Persamaan \eqref{eq:mean_nb} dan Persamaan \eqref{eq:var_nb}:
 \begin{equation}
+\label{eq:mean_nb}
 E[Y_{it}] = \mu_{it}
 \end{equation}
 \begin{equation}
+\label{eq:var_nb}
 \text{Var}[Y_{it}] = \mu_{it} + \alpha \mu_{it}^2
 \end{equation}
 Suku kuadratik $\alpha \mu_{it}^2$ secara langsung memperlihatkan mekanisme penyerapan variabilitas ekstra. Ketika $\alpha \to 0$, varians mereduksi menjadi $\text{Var}[Y_{it}] = \mu_{it}$, yang ekuivalen dengan distribusi Poisson standar.
 
-Hubungan antara nilai harapan respon $\mu_{it}$ dengan kombinasi linear variabel prediktor dikaitkan melalui fungsi penghubung logaritmik (\textit{log-link function}):
+Hubungan antara nilai harapan respons $\mu_{it}$ dengan kombinasi linear variabel prediktor dikaitkan melalui fungsi penghubung logaritmik (\textit{log-link function}) pada Persamaan \eqref{eq:link_nb}:
 \begin{equation}
+\label{eq:link_nb}
 \ln(\mu_{it}) = \eta_{it} = \mathbf{x}_{it}^T \boldsymbol{\beta}
 \end{equation}
 Pendekatan Binomial Negatif menempati posisi yang seimbang dalam literatur: berbeda dengan model \textit{Quasi}-Poisson yang tidak memiliki fungsi probabilitas riil, Binomial Negatif merupakan model probabilistik parametrik penuh dengan \textit{proper likelihood}, sehingga sangat kompatibel untuk perluasan inferensi hierarkis Bayesian \cite{11, 16}.
 
 \subsection{Estimasi Parameter}
-Dalam kerangka statistika klasik, estimasi parameter vektor koefisien $\boldsymbol{\beta}$ dan parameter dispersi $\alpha$ dilakukan menggunakan metode kemungkinan maksimum (\textit{Maximum Likelihood Estimation} / MLE). Fungsi log-likelihood untuk sampel independen berukuran $n = N \times T$ dirumuskan sebagai:
+Dalam kerangka statistika klasik, estimasi parameter vektor koefisien $\boldsymbol{\beta}$ dan parameter dispersi $\alpha$ dilakukan menggunakan metode kemungkinan maksimum (\textit{Maximum Likelihood Estimation} / MLE). Fungsi log-likelihood untuk sampel independen berukuran $n = N \times T$ dirumuskan pada Persamaan \eqref{eq:loglik_nb2}:
 \begin{equation}
 \begin{split}
 \ell(\boldsymbol{\beta}, \alpha) &= \sum_{i=1}^{N} \sum_{t=1}^{T} \Biggl\{ \ln\Gamma\left(y_{it} + \frac{1}{\alpha}\right) - \ln\Gamma(y_{it}+1) - \ln\Gamma\left(\frac{1}{\alpha}\right) \\
@@ -146,8 +163,9 @@ Dalam kerangka statistika klasik, estimasi parameter vektor koefisien $\boldsymb
 \end{split}
 \label{eq:loglik_nb2}
 \end{equation}
-Turunan parsial pertama dari $\ell(\boldsymbol{\beta}, \alpha)$ terhadap $\boldsymbol{\beta}$ menghasilkan persamaan skor (\textit{score equation}) non-linear:
+Turunan parsial pertama dari $\ell(\boldsymbol{\beta}, \alpha)$ terhadap $\boldsymbol{\beta}$ menghasilkan persamaan skor (\textit{score equation}) non-linear pada Persamaan \eqref{eq:score_nb}:
 \begin{equation}
+\label{eq:score_nb}
 \frac{\partial \ell}{\partial \boldsymbol{\beta}} = \sum_{i=1}^{N} \sum_{t=1}^{T} \frac{y_{it} - \mu_{it}}{1 + \alpha \mu_{it}} \mathbf{x}_{it} = \mathbf{0}
 \end{equation}
 Penyelesaian sistem persamaan di atas tidak memiliki solusi bentuk tertutup (\textit{closed-form solution}), sehingga diselesaikan secara iteratif menggunakan algoritma numerik seperti \textit{Newton-Raphson} atau \textit{Iteratively Reweighted Least Squares} \textup{(IRLS)}.
@@ -155,12 +173,14 @@ Penyelesaian sistem persamaan di atas tidak memiliki solusi bentuk tertutup (\te
 \subsection{Pengujian Hipotesis}
 Pengujian hipotesis pada model klasik dilakukan melalui dua pendekatan:
 \begin{enumerate}
-    \item \textbf{Uji Serentak (Likelihood Ratio Test / LRT):} Menguji apakah sekurang-kurangnya satu variabel prediktor berpengaruh signifikan terhadap variabel respon ($H_0: \beta_1 = \beta_2 = \dots = \beta_k = 0$). Statistik uji LRT dirumuskan sebagai:
+    \item \textbf{Uji Serentak (Likelihood Ratio Test / LRT):} Menguji apakah sekurang-kurangnya satu variabel prediktor berpengaruh signifikan terhadap variabel respons ($H_0: \beta_1 = \beta_2 = \dots = \beta_k = 0$). Statistik uji LRT dirumuskan pada Persamaan \eqref{eq:lrt}:
     \begin{equation}
+    \label{eq:lrt}
     G^2 = -2 \left[ \ell(\hat{\boldsymbol{\beta}}_{\text{reduced}}) - \ell(\hat{\boldsymbol{\beta}}_{\text{full}}) \right] \sim \chi^2(k)
     \end{equation}
-    \item \textbf{Uji Parsial (Uji Wald):} Menguji signifikansi masing-masing koefisien prediktor secara individual ($H_0: \beta_j = 0$). Statistik uji Wald didefinisikan sebagai:
+    \item \textbf{Uji Parsial (Uji Wald):} Menguji signifikansi masing-masing koefisien prediktor secara individual ($H_0: \beta_j = 0$). Statistik uji Wald didefinisikan pada Persamaan \eqref{eq:wald}:
     \begin{equation}
+    \label{eq:wald}
     W_j = \left( \frac{\hat{\beta}_j}{\text{SE}(\hat{\beta}_j)} \right)^2 \sim \chi^2(1) \quad \text{atau} \quad Z_j = \frac{\hat{\beta}_j}{\text{SE}(\hat{\beta}_j)} \sim \mathcal{N}(0, 1)
     \end{equation}
 \end{enumerate}
@@ -169,36 +189,42 @@ Meskipun pengujian klasik ini menjadi pijakan dasar, keterbatasan algoritma opti
 \section{Model Spasio-Temporal Binomial Negatif Bayesian}
 
 \subsection{Konsep Pemodelan Spasial Besag--York--Molli\'{e} (BYM)}
-Dalam pemodelan data area, heterogenitas spasial sering kali bersumber dari dua proses yang berbeda: keterikatan geografis antarwilayah bertetangga (\textit{spatial spillover}) dan variabilitas lokal unik yang terisolasi. Model hirarkis spasial \textit{Besag--York--Molli\'{e}} \textup{(BYM)} mengakomodasi kedua proses tersebut dengan membagi efek acak spasial total menjadi dua komponen aditif independen \cite{13, 15}:
+Dalam pemodelan data area, heterogenitas spasial sering kali bersumber dari dua proses yang berbeda: keterikatan geografis antarwilayah bertetangga (\textit{spatial spillover}) dan variabilitas lokal unik yang terisolasi. Model hierarkis spasial Besag--York--Molli\'{e} \textup{(BYM)} mengakomodasi kedua proses tersebut dengan membagi efek acak spasial total menjadi dua komponen aditif independen sebagaimana Persamaan \eqref{eq:bym_total} \cite{13, 15}:
 \begin{equation}
+\label{eq:bym_total}
 s_i = u_i + v_i
 \end{equation}
-Komponen pertama, $u_i$, merupakan efek acak terstruktur spasial yang dimodelkan melalui proses \textit{Intrinsic Conditional Autoregressive} \textup{(ICAR)}. Distribusi bersyarat dari $u_i$ bergantung pada nilai rata-rata wilayah tetangga:
+Komponen pertama, $u_i$, merupakan efek acak terstruktur spasial yang dimodelkan melalui proses \textit{Intrinsic Conditional Autoregressive} \textup{(ICAR)}. Distribusi bersyarat dari $u_i$ bergantung pada nilai rata-rata wilayah tetangga seperti dirumuskan pada Persamaan \eqref{eq:icar}:
 \begin{equation}
+\label{eq:icar}
 u_i \mid \mathbf{u}_{-i}, \tau_u \sim \mathcal{N}\left( \frac{\sum_{j \in \delta_i} w_{ij} u_j}{\sum_{j \in \delta_i} w_{ij}}, \frac{1}{\tau_u \sum_{j \in \delta_i} w_{ij}} \right)
 \end{equation}
-dengan $\delta_i$ menyatakan himpunan wilayah yang bertetangga dengan wilayah $i$, $w_{ij}$ adalah elemen matriks ketetanggaan spasial, dan $\tau_u$ merupakan parameter presisi spasial terstruktur.
+dengan $\delta_i$ menyatakan himpunan wilayah yang bertetangga dengan wilayah $i$, $w_{ij}$ adalah elemen matriks ketetanggaan spasial, dan $\tau_u$ merupakan parameter presisi spasial terstruktur. Agar parameter teridentifikasi terhadap intersep keseluruhan, diberlakukan kendala penjumlahan nol ($\sum_{i=1}^N u_i = 0$).
 
-Komponen kedua, $v_i$, merupakan efek acak spasial tak terstruktur (\textit{unstructured random effect}) yang menangkap heterogenitas lokal independen dan mengabsorpsi keberadaan amatan ekstrem (\textit{spatial outlier}):
+Komponen kedua, $v_i$, merupakan efek acak spasial tak terstruktur (\textit{unstructured random effect}) yang menangkap heterogenitas lokal independen dan mengabsorpsi keberadaan amatan ekstrem (\textit{spatial outlier}) sesuai Persamaan \eqref{eq:iid_v}:
 \begin{equation}
+\label{eq:iid_v}
 v_i \sim \mathcal{N}\left(0, \frac{1}{\tau_v}\right)
 \end{equation}
 dengan $\tau_v$ menyatakan parameter presisi efek acak tak terstruktur. Pemisahan ini memberikan fleksibilitas tinggi bagi model untuk tidak memaksakan penghalusan spasial (\textit{smoothing}) secara berlebihan pada wilayah anomali.
 
 \subsection{Konsep Pemodelan Temporal Random Walk Orde 1 (RW1)}
-Dinamika perubahan angka kejahatan antarwaktu dimodelkan secara dinamis menggunakan proses stokastik waktu diskrit \textit{Random Walk} Orde 1 \textup{(RW1)}. Formulasi RW1 mengasumsikan bahwa ekspektasi keadaan pada periode $t$ bergantung langsung pada realisasi pada periode $t-1$ \cite{10, 15}:
+Dinamika perubahan angka kejahatan antarwaktu dimodelkan secara dinamis menggunakan proses stokastik waktu diskrit \textit{Random Walk} Orde 1 \textup{(RW1)}. Formulasi RW1 mengasumsikan bahwa ekspektasi keadaan pada periode $t$ bergantung langsung pada realisasi pada periode $t-1$ sesuai Persamaan \eqref{eq:rw1_state} \cite{10, 15}:
 \begin{equation}
+\label{eq:rw1_state}
 \gamma_t = \gamma_{t-1} + \epsilon_t, \quad \epsilon_t \sim \mathcal{N}\left(0, \frac{1}{\tau_\gamma}\right)
 \end{equation}
-Secara ekuivalen, selisih tingkat pertama dari tren temporal diasumsikan saling bebas dan berdistribusi normal:
+Secara ekuivalen, selisih tingkat pertama dari tren temporal diasumsikan saling bebas dan berdistribusi normal pada Persamaan \eqref{eq:rw1_diff}:
 \begin{equation}
+\label{eq:rw1_diff}
 \Delta \gamma_t = (\gamma_t - \gamma_{t-1}) \sim \mathcal{N}\left(0, \frac{1}{\tau_\gamma}\right)
 \end{equation}
-untuk $t = 2, \dots, T$, dengan $\tau_\gamma$ adalah parameter presisi temporal. Struktur RW1 sangat adaptif dalam menangkap pola tren temporal non-linear tanpa menuntut asumsi bentuk fungsional parametrik yang kaku.
+untuk $t = 2, \dots, T$, dengan $\tau_\gamma$ adalah parameter presisi temporal dan kendala identifiabilitas $\sum_{t=1}^T \gamma_t = 0$. Struktur RW1 sangat adaptif dalam menangkap pola tren temporal non-linear tanpa menuntut asumsi bentuk fungsional parametrik yang kaku.
 
 \subsection{Struktur Model Spasio-Temporal Utuh}
-Dengan menggabungkan kovariat sosio-ekonomi terstandardisasi, efek spasial BYM, dan tren temporal RW1, persamaan prediktor linear untuk model Bayesian Binomial Negatif spasio-temporal dirumuskan secara utuh sebagai berikut:
+Dengan menggabungkan kovariat sosio-ekonomi terstandardisasi, efek spasial BYM, dan tren temporal RW1, persamaan prediktor linear untuk model Bayesian Binomial Negatif spasio-temporal dirumuskan secara utuh pada Persamaan \eqref{eq:model_utuh}:
 \begin{equation}
+\label{eq:model_utuh}
 \ln(\mu_{it}) = \beta_0 + \beta_1 X_{1it} + \beta_2 X_{2it} + \beta_3 Z_{\ln(X_{3it})} + u_i + v_i + \gamma_t
 \end{equation}
 dengan rincian komponen:
@@ -210,46 +236,54 @@ dengan rincian komponen:
     \item $v_i$: efek spasial tak terstruktur i.i.d.;
     \item $\gamma_t$: efek tren temporal RW1.
 \end{itemize}
-Interpretasi besaran pengaruh kovariat dilakukan melalui transformasi eksponensial koefisien ke dalam rasio risiko relatif (\textit{Relative Risk} / RR):
+Interpretasi besaran pengaruh kovariat dilakukan melalui transformasi eksponensial koefisien ke dalam rasio risiko relatif (\textit{Relative Risk} / RR) pada Persamaan \eqref{eq:rr}:
 \begin{equation}
+\label{eq:rr}
 \text{RR}_k = \exp(\beta_k)
 \end{equation}
 Nilai $\text{RR}_k > 1$ mengindikasikan bahwa setiap kenaikan satu satuan prediktor berkaitan dengan peningkatan risiko kejahatan relatif sebesar $(\text{RR}_k - 1) \times 100\%$, dengan mengasumsikan variabel lain konstan.
 
 \subsection{Distribusi Prior dan Posterior}
-Dalam paradigma Bayesian, inferensi statistik didasarkan pada distribusi \textit{posterior} yang merupakan sintesis antara fungsi kemungkinan data (\textit{likelihood}) dan keyakinan awal mengenai parameter melalui distribusi \textit{prior} \cite{14}. Berdasarkan Teorema Bayes:
+Dalam paradigma Bayesian, inferensi statistik didasarkan pada distribusi \textit{posterior} yang merupakan sintesis antara fungsi kemungkinan data (\textit{likelihood}) dan keyakinan awal mengenai parameter melalui distribusi \textit{prior} berdasarkan Teorema Bayes pada Persamaan \eqref{eq:bayes} \cite{14}:
 \begin{equation}
+\label{eq:bayes}
 p(\boldsymbol{\theta}, \boldsymbol{\psi} \mid \mathbf{y}) = \frac{p(\mathbf{y} \mid \boldsymbol{\theta}, \boldsymbol{\psi}) \, p(\boldsymbol{\theta} \mid \boldsymbol{\psi}) \, p(\boldsymbol{\psi})}{p(\mathbf{y})} \propto p(\mathbf{y} \mid \boldsymbol{\theta}, \boldsymbol{\psi}) \, p(\boldsymbol{\theta} \mid \boldsymbol{\psi}) \, p(\boldsymbol{\psi})
 \end{equation}
 dengan $\mathbf{y}$ adalah vektor data amatan, $\boldsymbol{\theta} = (\boldsymbol{\beta}, \mathbf{u}, \mathbf{v}, \boldsymbol{\gamma})$ adalah vektor parameter laten, dan $\boldsymbol{\psi} = (\alpha, \tau_u, \tau_v, \tau_\gamma)$ adalah vektor hiperparameter.
 
 Guna menjaga objektivitas inferensi dan membiarkan data mendominasi pembentukan posterior, distribusi \textit{prior} non-informatif atau \textit{weakly informative} ditetapkan sebagai berikut:
 \begin{enumerate}
-    \item Koefisien regresi diasumsikan berdistribusi Normal dengan varians yang besar:
+    \item Koefisien regresi prediktor diasumsikan berdistribusi Normal dengan varians besar ($\tau_\beta = 0{,}001$, setara $\sigma_\beta^2 = 10^3$) mengikuti spesifikasi baku R-INLA pada Persamaan \eqref{eq:prior_beta}:
     \begin{equation}
-    \beta_k \sim \mathcal{N}(0, 10^4), \quad k = 0, 1, 2, 3
+    \label{eq:prior_beta}
+    \beta_k \sim \mathcal{N}(0, 10^3), \quad k = 1, 2, 3
     \end{equation}
-    \item Hiperparameter presisi pada skala logaritma diasumsikan mengikuti distribusi Log-Gamma (spesifikasi bawaan R-INLA):
+    sedangkan intersep $\beta_0$ ditetapkan mengikuti \textit{flat prior} ($p(\beta_0) \propto 1$).
+    \item Hiperparameter presisi pada skala logaritma diasumsikan mengikuti distribusi Log-Gamma (spesifikasi bawaan R-INLA) pada Persamaan \eqref{eq:prior_tau}:
     \begin{equation}
+    \label{eq:prior_tau}
     \ln(\tau_u), \ln(\tau_v), \ln(\tau_\gamma) \sim \text{Log-Gamma}(1, 0{,}0005)
     \end{equation}
-    \item Parameter dispersi Binomial Negatif ditetapkan mengikuti prior non-informatif standar pada ruang parameter positif.
+    \item Parameter dispersi Binomial Negatif ditetapkan mengikuti \textit{prior} non-informatif standar pada ruang parameter positif.
 \end{enumerate}
 
 \subsection{Estimasi Parameter dengan Integrated Nested Laplace Approximation (INLA)}
-Estimasi parameter model hirarkis Bayesian secara konvensional mengandalkan simulasi berbasis \textit{Markov Chain Monte Carlo} \textup{(MCMC)}, seperti algoritma \textit{Gibbs Sampling} atau \textit{Hamiltonian Monte Carlo}. Kendati MCMC bersifat eksak secara asimtotik, metode ini memiliki kelemahan komputasional yang nyata, seperti waktu konvergensi yang lama, kendala korelasi antarrantai, serta beban memori yang berat ketika diterapkan pada model spasio-temporal berdimensi tinggi.
+Estimasi parameter model hierarkis Bayesian secara konvensional mengandalkan simulasi berbasis \textit{Markov Chain Monte Carlo} \textup{(MCMC)}, seperti algoritma \textit{Gibbs Sampling} atau \textit{Hamiltonian Monte Carlo}. Kendati MCMC bersifat eksak secara asimtotik, metode ini memiliki kelemahan komputasional yang nyata, seperti waktu konvergensi yang lama, kendala korelasi antarrantai, serta beban memori yang berat ketika diterapkan pada model spasio-temporal berdimensi tinggi.
 
-Sebagai alternatif komputasional yang efisien, Rue dkk. (2009) mengembangkan pendekatan \textit{Integrated Nested Laplace Approximation} \textup{(INLA)} yang dirancang khusus untuk kelas model Gaussian laten (\textit{Latent Gaussian Models} / LGM) \cite{14}. INLA menggantikan simulasi MCMC dengan serangkaian aproksimasi numerik analitis deterministik berbasis ekspansi deret Taylor (aproksimasi Laplace).
+Sebagai alternatif komputasional yang efisien, pendekatan \textit{Integrated Nested Laplace Approximation} \textup{(INLA)} dikembangkan secara khusus untuk kelas model Gaussian laten (\textit{Latent Gaussian Models} / LGM) \cite{14}. INLA menggantikan simulasi MCMC dengan serangkaian aproksimasi numerik analitis deterministik berbasis ekspansi deret Taylor (aproksimasi Laplace).
 
-Distribusi marginal posterior dari parameter laten $\theta_j$ dan hiperparameter $\psi_k$ diaproksimasi melalui integrasi bersarang:
+Distribusi marginal posterior dari parameter laten $\theta_j$ dan hiperparameter $\psi_k$ diaproksimasi melalui integrasi bersarang pada Persamaan \eqref{eq:inla_theta} dan Persamaan \eqref{eq:inla_psi}:
 \begin{equation}
+\label{eq:inla_theta}
 \tilde{p}(\theta_j \mid \mathbf{y}) = \int \tilde{p}(\theta_j \mid \boldsymbol{\psi}, \mathbf{y}) \, \tilde{p}(\boldsymbol{\psi} \mid \mathbf{y}) \, d\boldsymbol{\psi}
 \end{equation}
 \begin{equation}
+\label{eq:inla_psi}
 \tilde{p}(\psi_k \mid \mathbf{y}) = \int \tilde{p}(\boldsymbol{\psi} \mid \mathbf{y}) \, d\boldsymbol{\psi}_{-k}
 \end{equation}
-Aproksimasi posterior bersama dari hiperparameter, $\tilde{p}(\boldsymbol{\psi} \mid \mathbf{y})$, diperoleh dengan rumus Laplace:
+Aproksimasi posterior bersama dari hiperparameter, $\tilde{p}(\boldsymbol{\psi} \mid \mathbf{y})$, diperoleh melalui rumus Laplace pada Persamaan \eqref{eq:inla_laplace}:
 \begin{equation}
+\label{eq:inla_laplace}
 \left. \tilde{p}(\boldsymbol{\psi} \mid \mathbf{y}) \propto \frac{p(\mathbf{y}, \boldsymbol{\theta}, \boldsymbol{\psi})}{\tilde{p}_G(\boldsymbol{\theta} \mid \boldsymbol{\psi}, \mathbf{y})} \right|_{\boldsymbol{\theta} = \boldsymbol{\theta}^*(\boldsymbol{\psi})}
 \end{equation}
 dengan $\tilde{p}_G(\boldsymbol{\theta} \mid \boldsymbol{\psi}, \mathbf{y})$ adalah aproksimasi Gaussian terhadap densitas bersyarat $\boldsymbol{\theta}$, dan $\boldsymbol{\theta}^*(\boldsymbol{\psi})$ adalah modus dari distribusi tersebut untuk nilai $\boldsymbol{\psi}$ tertentu. Melalui pendekatan ini, estimasi posterior diperoleh secara deterministik dalam hitungan detik hingga menit dengan tingkat akurasi yang setara dengan simulasi MCMC intensif \cite{14, 15}.
@@ -257,14 +291,15 @@ dengan $\tilde{p}_G(\boldsymbol{\theta} \mid \boldsymbol{\psi}, \mathbf{y})$ ada
 \subsection{Inferensi Posterior dan Selang Kredibel}
 Dalam kerangka statistika Bayesian, evaluasi pengaruh variabel prediktor tidak didasarkan pada konsep nilai $p$ (\textit{p-value}) atau penolakan hipotesis nol secara kaku, melainkan melalui evaluasi langsung terhadap sebaran distribusi \textit{posterior} parameter.
 
-Ukuran kuantifikasi ketidakpastian dievaluasi menggunakan Selang Kredibel 95\% (\textit{95\% Credible Interval}), yang dibentuk dari persentil ke-2,5 dan persentil ke-97,5 dari distribusi posterior marginal:
+Ukuran kuantifikasi ketidakpastian dievaluasi menggunakan Selang Kredibel 95\% (\textit{95\% Credible Interval}), yang dibentuk dari persentil ke-2,5 dan persentil ke-97,5 dari distribusi posterior marginal pada Persamaan \eqref{eq:ci95}:
 \begin{equation}
+\label{eq:ci95}
 P\left( \hat{\beta}_{j, 0{,}025} \le \beta_j \le \hat{\beta}_{j, 0{,}975} \;\middle|\; \mathbf{y} \right) = \int_{\hat{\beta}_{j, 0{,}025}}^{\hat{\beta}_{j, 0{,}975}} p(\beta_j \mid \mathbf{y}) \, d\beta_j = 0{,}95
 \end{equation}
 Secara ilmiah, kriteria pengambilan kesimpulan dirumuskan sebagai berikut:
 \begin{itemize}
     \item Suatu variabel prediktor dinilai memiliki pengaruh substansial (berpengaruh nyata secara empiris) terhadap tingkat kriminalitas apabila selang kredibel 95\% dari koefisien regresi $\beta_j$ \textbf{tidak memuat nilai nol} ($0 \notin [\hat{\beta}_{j, 0{,}025}, \, \hat{\beta}_{j, 0{,}975}]$), atau setara dengan selang kredibel pada skala \textit{Relative Risk} yang \textbf{tidak memuat nilai satu} ($1 \notin [\exp(\hat{\beta}_{j, 0{,}025}), \, \exp(\hat{\beta}_{j, 0{,}975})]$).
-    \item Sebaliknya, apabila selang kredibel memuat nilai nol, hal tersebut mengindikasikan bahwa tidak terdapat bukti empiris yang cukup kuat dari data untuk menyatakan adanya pengaruh arah dari prediktor tersebut terhadap variabel respon.
+    \item Sebaliknya, apabila selang kredibel memuat nilai nol, hal tersebut mengindikasikan bahwa tidak terdapat bukti empiris yang cukup kuat dari data untuk menyatakan adanya pengaruh arah dari prediktor tersebut terhadap variabel respons.
 \end{itemize}
 
 \section{Kriteria Kebaikan Model}
@@ -274,30 +309,41 @@ Untuk membandingkan performa kecocokan model dan menentukan spesifikasi terbaik 
 \subsection{Deviance Information Criterion (DIC)}
 \textit{Deviance Information Criterion} \textup{(DIC)} merupakan generalisasi dari kriteria informasi klasik (seperti AIC) yang dirancang khusus untuk mengevaluasi model hierarkis berparameter acak \cite{15, 17}. DIC mengombinasikan ukuran kebaikan suai (\textit{goodness-of-fit}) dengan penalti terhadap kompleksitas model.
 
-Statistik \textit{Deviance} didefinisikan sebagai $D(\boldsymbol{\theta}) = -2 \ln p(\mathbf{y} \mid \boldsymbol{\theta})$. Nilai DIC dihitung melalui formulasi:
+Statistik \textit{Deviance} didefinisikan sebagai $D(\boldsymbol{\theta}) = -2 \ln p(\mathbf{y} \mid \boldsymbol{\theta})$. Nilai DIC dihitung melalui formulasi pada Persamaan \eqref{eq:dic} dan Persamaan \eqref{eq:pd}:
 \begin{equation}
+\label{eq:dic}
 \text{DIC} = \bar{D} + p_D
 \end{equation}
 dengan $\bar{D} = E_{\boldsymbol{\theta} \mid \mathbf{y}}[D(\boldsymbol{\theta})]$ adalah rata-rata deviance posterior yang mengukur ketidakcocokan model terhadap data, dan $p_D$ adalah jumlah parameter efektif yang mencerminkan derajat kompleksitas model:
 \begin{equation}
+\label{eq:pd}
 p_D = \bar{D} - D(\bar{\boldsymbol{\theta}})
 \end{equation}
 dengan $D(\bar{\boldsymbol{\theta}})$ merupakan deviance yang dievaluasi pada rata-rata posterior parameter laten. Semakin kecil nilai DIC, semakin baik model dalam menyeimbangkan antara kecocokan data dan kesederhanaan struktur parameter.
 
-\subsection{Watanabe-Akaike Information Criterion (WAIC)}
-\textit{Watanabe-Akaike Information Criterion} \textup{(WAIC)}, atau dikenal pula sebagai \textit{Widely Applicable Information Criterion}, merupakan kriteria pemilihan model Bayesian murni yang sepenuhnya didasarkan pada distribusi prediktif posterior secara titik demi titik (\textit{pointwise predictive distribution}) \cite{15, 18}. Berbeda dengan DIC yang bergantung pada estimasi titik parameter, WAIC memperhitungkan ketidakpastian seluruh distribusi posterior sehingga dinilai lebih stabil dan tepat untuk model Bayesian hierarkis.
+\subsection{Watanabe--Akaike Information Criterion (WAIC)}
+\textit{Watanabe--Akaike Information Criterion} \textup{(WAIC)}, atau dikenal pula sebagai \textit{Widely Applicable Information Criterion}, merupakan kriteria pemilihan model Bayesian murni yang sepenuhnya didasarkan pada distribusi prediktif posterior secara titik demi titik (\textit{pointwise predictive distribution}) \cite{15, 18}. Berbeda dengan DIC yang bergantung pada estimasi titik parameter, WAIC memperhitungkan ketidakpastian seluruh distribusi posterior sehingga dinilai lebih stabil dan tepat untuk model Bayesian hierarkis.
 
-Nilai WAIC diformulasikan sebagai:
+Nilai WAIC diformulasikan pada Persamaan \eqref{eq:waic}, Persamaan \eqref{eq:lppd}, dan Persamaan \eqref{eq:pwaic}:
 \begin{equation}
+\label{eq:waic}
 \text{WAIC} = -2 \, (\text{lppd} - p_{\text{WAIC}})
 \end{equation}
 dengan $\text{lppd}$ menyatakan kerapatan prediktif posterior terlogaritma (\textit{log pointwise predictive density}):
 \begin{equation}
+\label{eq:lppd}
 \text{lppd} = \sum_{i=1}^{N} \sum_{t=1}^{T} \ln \left( \int p(y_{it} \mid \boldsymbol{\theta}) \, p(\boldsymbol{\theta} \mid \mathbf{y}) \, d\boldsymbol{\theta} \right)
 \end{equation}
 dan $p_{\text{WAIC}}$ adalah penalti terhadap jumlah parameter efektif yang dihitung dari varians log-likelihood posterior:
 \begin{equation}
+\label{eq:pwaic}
 p_{\text{WAIC}} = \sum_{i=1}^{N} \sum_{t=1}^{T} \text{Var}_{\boldsymbol{\theta} \mid \mathbf{y}} \left[ \ln p(y_{it} \mid \boldsymbol{\theta}) \right]
 \end{equation}
 
 Dalam pengambilan keputusan model terbaik, model yang menghasilkan nilai \textbf{DIC dan WAIC terendah} dipilih sebagai model yang paling memadai dan unggul secara komparatif untuk merepresentasikan dinamika spasio-temporal data kriminalitas di Provinsi Lampung.
+
+\section{Kerangka Pemikiran}
+
+Berdasarkan landasan teori dan tinjauan metodologis yang telah diuraikan, kerangka pemikiran penelitian ini berawal dari permasalahan empiris tingginya disparitas dan fluktuasi jumlah kejadian kejahatan ($Y$) di 15 kabupaten/kota Provinsi Lampung selama periode 2020--2024. Secara kriminologis, variasi kejahatan tersebut dipengaruhi oleh determinan struktural sosio-ekonomi yang direpresentasikan oleh Persentase Penduduk Miskin ($X_1$), Tingkat Pengangguran Terbuka ($X_2$), dan Kepadatan Penduduk terstandardisasi ($Z_{\ln(X_3)}$) \cite{7, 8, 9}.
+
+Pada tahap diagnostik awal melalui \textit{Exploratory Data Analysis}, data pencacahan kriminalitas dievaluasi terhadap gejala overdispersi berat ($\text{Var}[Y] > E[Y]$), multikolinearitas antarprediktor, heterogenitas spasial antarwilayah, serta dinamika tren temporal tahunan. Temuan overdispersi berat dan variasi spasio-temporal menjadi dasar penolakan model regresi klasik dan peralihan menuju model hierarkis Bayesian Binomial Negatif. Dalam kerangka ini, heterogenitas antarwilayah didekomposisi menggunakan struktur spasial Besag--York--Molli\'{e} \textup{(BYM)} yang memisahkan efek tetangga terstruktur ($u_i$) dan anomali lokal tak terstruktur ($v_i$), sementara pergeseran tren antarwaktu ditangkap melalui proses \textit{Random Walk} Orde 1 \textup{(RW1)} ($\gamma_t$). Seluruh parameter diestimasi secara deterministik menggunakan pendekatan R-INLA, kemudian dievaluasi signifikansi pengaruh kovariatnya melalui selang kredibel 95\% serta dibandingkan kinerjanya terhadap model Bayesian global menggunakan kriteria DIC dan WAIC untuk memperoleh model terbaik.
