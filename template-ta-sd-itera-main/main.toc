@@ -1,0 +1,75 @@
+\babel@toc {bahasa}{}\relax 
+\babel@toc {bahasa}{}\relax 
+\babel@toc {bahasa}{}\relax 
+\contentsline {chapter}{HALAMAN JUDUL}{i}{Doc-Start}%
+\contentsline {chapter}{HALAMAN PENGESAHAN}{ii}{chapter*.1}%
+\contentsline {chapter}{HALAMAN PERNYATAAN ORISINALITAS}{iii}{chapter*.2}%
+\contentsline {chapter}{HALAMAN PERNYATAAN PERSETUJUAN PUBLIKASI}{iv}{chapter*.3}%
+\contentsline {chapter}{ABSTRAK}{v}{chapter*.4}%
+\babel@toc {english}{}\relax 
+\contentsline {chapter}{\emph {ABSTRACT}}{vi}{chapter*.5}%
+\babel@toc {bahasa}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {bahasa}{}\relax 
+\contentsline {chapter}{MOTTO}{vii}{chapter*.6}%
+\contentsline {chapter}{HALAMAN PERSEMBAHAN}{viii}{chapter*.7}%
+\contentsline {chapter}{KATA PENGANTAR}{ix}{chapter*.8}%
+\contentsline {chapter}{DAFTAR ISI}{x}{Item.14}%
+\contentsline {chapter}{DAFTAR GAMBAR}{x}{section*.16}%
+\contentsline {chapter}{DAFTAR TABEL}{xi}{section*.18}%
+\contentsline {chapter}{\numberline {I}PENDAHULUAN}{1}{chapter.20}%
+\contentsline {section}{\numberline {1.1}Latar Belakang}{1}{section.21}%
+\contentsline {section}{\numberline {1.2}Rumusan Masalah}{4}{section.22}%
+\contentsline {section}{\numberline {1.3}Tujuan Penelitian}{5}{section.27}%
+\contentsline {section}{\numberline {1.4}Batasan Masalah}{5}{section.32}%
+\contentsline {section}{\numberline {1.5}Manfaat Penelitian}{7}{section.38}%
+\contentsline {chapter}{\numberline {II}TINJAUAN PUSTAKA}{8}{chapter.41}%
+\contentsline {section}{\numberline {2.1}Penelitian Sebelumnya}{8}{section.42}%
+\contentsline {section}{\numberline {2.2}Exploratory Data Analysis (EDA)}{9}{section.44}%
+\contentsline {subsection}{\numberline {2.2.1}Statistik Deskriptif dan Visualisasi Spasial}{9}{subsection.45}%
+\contentsline {subsection}{\numberline {2.2.2}Overdispersi}{10}{subsection.46}%
+\contentsline {subsection}{\numberline {2.2.3}Multikolinieritas}{11}{subsection.51}%
+\contentsline {subsection}{\numberline {2.2.4}Autokorelasi Spasial}{12}{subsection.53}%
+\contentsline {subsection}{\numberline {2.2.5}Autokorelasi Temporal}{13}{subsection.60}%
+\contentsline {section}{\numberline {2.3}Regresi Binomial Negatif}{14}{section.62}%
+\contentsline {subsection}{\numberline {2.3.1}Distribusi Binomial Negatif}{14}{subsection.63}%
+\contentsline {subsection}{\numberline {2.3.2}Estimasi Parameter}{15}{subsection.69}%
+\contentsline {subsection}{\numberline {2.3.3}Pengujian Hipotesis}{15}{subsection.72}%
+\contentsline {section}{\numberline {2.4}Model Spasio-Temporal Binomial Negatif Bayesian}{16}{section.77}%
+\contentsline {subsection}{\numberline {2.4.1}Konsep Pemodelan Spasial Besag--York--Molli\'{e} (BYM)}{16}{subsection.78}%
+\contentsline {subsection}{\numberline {2.4.2}Konsep Pemodelan Temporal Random Walk Orde 1 (RW1)}{17}{subsection.82}%
+\contentsline {subsection}{\numberline {2.4.3}Struktur Model Spasio-Temporal Utuh}{17}{subsection.85}%
+\contentsline {subsection}{\numberline {2.4.4}Distribusi Prior dan Posterior}{18}{subsection.88}%
+\contentsline {subsection}{\numberline {2.4.5}Estimasi Parameter dengan Integrated Nested Laplace Approximation (INLA)}{19}{subsection.95}%
+\contentsline {subsection}{\numberline {2.4.6}Inferensi Posterior dan Selang Kredibel}{20}{subsection.99}%
+\contentsline {section}{\numberline {2.5}Kriteria Kebaikan Model}{21}{section.101}%
+\contentsline {subsection}{\numberline {2.5.1}Deviance Information Criterion (DIC)}{21}{subsection.102}%
+\contentsline {subsection}{\numberline {2.5.2}Watanabe-Akaike Information Criterion (WAIC)}{22}{subsection.105}%
+\contentsline {chapter}{\numberline {III}METODE PENELITIAN}{23}{chapter.109}%
+\contentsline {section}{\numberline {3.1}Isi Metode Penelitian}{23}{section.110}%
+\contentsline {section}{\numberline {3.2}Data}{23}{section.111}%
+\contentsline {section}{\numberline {3.3}Alat dan Bahan}{23}{section.112}%
+\contentsline {subsection}{\numberline {3.3.1}Perangkat Keras}{23}{subsection.113}%
+\contentsline {subsection}{\numberline {3.3.2}Perangkat Lunak}{23}{subsection.114}%
+\contentsline {section}{\numberline {3.4}Alur Penelitian}{24}{section.117}%
+\contentsline {section}{\numberline {3.5}Tahapan Pelaksanaan}{24}{section.118}%
+\contentsline {section}{\numberline {3.6}Jadwal Kegiatan}{24}{section.119}%
+\contentsline {section}{\numberline {3.7}Melampirkan Gambar}{25}{section.121}%
+\contentsline {section}{\numberline {3.8}Program}{25}{section.123}%
+\contentsline {chapter}{\numberline {IV}HASIL DAN PEMBAHASAN}{27}{chapter.154}%
+\contentsline {section}{\numberline {4.1}Isi Bab Hasil dan Pembahasan}{27}{section.155}%
+\contentsline {section}{\numberline {4.2}Melampirkan Tabel}{27}{section.156}%
+\contentsline {subsection}{\numberline {4.2.1}Subsubbab 2 2}{30}{subsection.158}%
+\contentsline {section}{\numberline {4.3}Subab 3}{30}{section.159}%
+\contentsline {chapter}{\numberline {V}KESIMPULAN DAN SARAN}{32}{chapter.162}%
+\contentsline {section}{\numberline {5.1}Kesimpulan}{32}{section.163}%
+\contentsline {section}{\numberline {5.2}Saran}{32}{section.168}%
+\contentsline {chapter}{DAFTAR PUSTAKA}{34}{section*.173}%
+\contentsline {chapter}{LAMPIRAN}{34}{section*.174}%
+\contentsline {chapter}{\numberline {A}Rencana Pengamatan}{35}{chapter.176}%
+\contentsline {chapter}{\numberline {B}Hasil Pengamatan}{36}{chapter.177}%
+\contentsline {section}{\numberline {{B}.1}\textit {Logbook} Pengamatan}{36}{section.178}%
+\contentsline {section}{\numberline {{B}.2}Objek pada Citra Pengamatan}{36}{section.179}%
+\contentsline {section}{\numberline {{B}.3}Dokumentasi Pengamatan}{36}{section.180}%
+\contentsline {chapter}{\numberline {C}Program}{37}{chapter.182}%
+\contentsline {chapter}{\numberline {D}Grafik Tambahan}{38}{chapter.214}%
