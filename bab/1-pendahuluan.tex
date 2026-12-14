@@ -16,43 +16,28 @@ Selain overdispersi, evaluasi awal juga memberikan gambaran empiris bahwa varias
 Berdasarkan urgensi teoretis dan pertimbangan metodologis tersebut, penelitian Tugas Akhir ini mengambil judul \textit{``Pemodelan Bayesian Binomial Negatif dengan Efek Spasial Besag--York--Molli\'{e} dan Temporal Random Walk Orde 1 pada Kriminalitas di Lampung''}. Pemodelan ini diharapkan menghasilkan estimasi parameter yang konsisten dan stabil berdasarkan distribusi \textit{posterior} Bayesian, mengidentifikasi model terbaik di antara beberapa spesifikasi yang diuji, serta memberikan kontribusi aplikatif dalam memahami variasi risiko kriminalitas antarwilayah guna mendukung perumusan strategi pencegahan kejahatan berbasis data bagi Pemerintah Daerah dan Kepolisian Daerah Provinsi Lampung \cite{2, 5, 10, 15}.
 
 \section{Rumusan Masalah}
-Berdasarkan paparan latar belakang pada Bagian \ref{section:latarbelakang}, maka permasalahan yang diangkat dalam penelitian Tugas Akhir ini dirumuskan ke dalam empat poin pertanyaan utama sebagai berikut:
+Berdasarkan uraian latar belakang di atas, rumusan masalah dalam penelitian Tugas Akhir ini adalah sebagai berikut:
 \begin{enumerate}
-    \item Bagaimana karakteristik deskriptif pola spasio-temporal data kriminalitas di 15 kabupaten/kota Provinsi Lampung periode 2020--2024 ditinjau dari distribusi data cacahan, indikasi overdispersi, kecenderungan pola spasial antarkabupaten/kota, serta tren temporal tahunan?
-    
-    \item Bagaimana estimasi parameter model Bayesian Binomial Negatif dengan mengintegrasikan efek spasial Besag--York--Molli\'{e} \textup{(BYM)} dan efek temporal \textit{Random Walk} Orde 1 \textup{(RW1)} pada data kriminalitas di 15 kabupaten/kota Provinsi Lampung periode 2020--2024?
-    
-    \item Bagaimana pengaruh faktor-faktor sosio-ekonomi (persentase kemiskinan, tingkat pengangguran terbuka, dan kepadatan penduduk) terhadap tingkat kriminalitas di Provinsi Lampung berdasarkan distribusi \textit{posterior} model Bayesian Binomial Negatif BYM--RW1 yang dikaji melalui selang kredibel 95\%?
-    
-    \item Bagaimana perbandingan kinerja model Bayesian Binomial Negatif dengan efek spasial Besag--York--Molli\'{e} \textup{(BYM)} dan temporal \textit{Random Walk} Orde 1 \textup{(RW1)} dibandingkan model Bayesian global (Poisson dan Binomial Negatif tanpa efek spasio-temporal) berdasarkan kriteria \textit{Deviance Information Criterion} \textup{(DIC)} dan \textit{Watanabe--Akaike Information Criterion} \textup{(WAIC)}?
+    \item Bagaimana gambaran pola spasio-temporal kriminalitas serta korelasi faktor sosio-ekonomi di Provinsi Lampung periode 2020--2024?
+    \item Bagaimana kinerja Regresi Binomial Negatif dalam mengatasi masalah overdispersi pada data kriminalitas dibandingkan Regresi Poisson?
+    \item Bagaimana pengaruh faktor sosio-ekonomi terhadap jumlah kejadian kriminalitas di Provinsi Lampung menggunakan pemodelan Spasio-Temporal Binomial Negatif Bayesian dengan struktur spasial Besag--York--Molli\'{e} \textup{(BYM)} dan temporal \textit{Random Walk} Orde 1 \textup{(RW1)} berbasis \textup{R-INLA}?
+    \item Bagaimana pemetaan tingkat risiko relatif kriminalitas (\textit{crime risk mapping}) antarkabupaten/kota di Provinsi Lampung berdasarkan hasil estimasi posterior model?
 \end{enumerate}
 
 \section{Tujuan Penelitian}
-Sejalan dengan rumusan masalah yang telah ditetapkan, tujuan yang ingin dicapai dalam penelitian Tugas Akhir ini adalah sebagai berikut:
+Sejalan dengan rumusan masalah yang telah ditetapkan, tujuan dari penelitian ini adalah sebagai berikut:
 \begin{enumerate}
-    \item Mengidentifikasi karakteristik deskriptif pola spasio-temporal data kriminalitas di 15 kabupaten/kota Provinsi Lampung periode 2020--2024, meliputi distribusi data cacahan, indikasi overdispersi, kecenderungan pola spasial antarkabupaten/kota, serta tren temporal tahunan sebagai dasar pemilihan pendekatan pemodelan.
-    
-    \item Mengestimasi parameter model Bayesian Binomial Negatif dengan mengintegrasikan efek spasial Besag--York--Molli\'{e} \textup{(BYM)} dan efek temporal \textit{Random Walk} Orde 1 \textup{(RW1)} pada data kriminalitas di 15 kabupaten/kota Provinsi Lampung periode 2020--2024.
-    
-    \item Menganalisis pengaruh faktor-faktor sosio-ekonomi (persentase kemiskinan, tingkat pengangguran terbuka, dan kepadatan penduduk) terhadap tingkat kriminalitas di Provinsi Lampung berdasarkan distribusi \textit{posterior} model Bayesian Binomial Negatif BYM--RW1 yang dikaji melalui selang kredibel 95\%.
-    
-    \item Mengevaluasi perbandingan kinerja dan mengidentifikasi model terbaik antara model Bayesian Binomial Negatif dengan efek spasial Besag--York--Molli\'{e} \textup{(BYM)} dan temporal \textit{Random Walk} Orde 1 \textup{(RW1)} dibandingkan model Bayesian global (Poisson dan Binomial Negatif tanpa efek spasio-temporal) menggunakan kriteria \textit{Deviance Information Criterion} \textup{(DIC)} dan \textit{Watanabe--Akaike Information Criterion} \textup{(WAIC)}.
+    \item Menganalisis pola spasio-temporal kriminalitas serta korelasi faktor sosio-ekonomi di Provinsi Lampung pada periode 2020--2024.
+    \item Membuktikan keunggulan Regresi Binomial Negatif dibandingkan Regresi Poisson dalam menangani overdispersi pada data pencacahan kriminalitas.
+    \item Mengestimasi parameter dan mengidentifikasi faktor sosio-ekonomi yang berpengaruh signifikan terhadap tingkat kriminalitas melalui model Spasio-Temporal Binomial Negatif Bayesian \textup{BYM--RW1} berbasis \textup{R-INLA}.
+    \item Memetakan tingkat risiko relatif kriminalitas (\textit{crime risk mapping}) di kabupaten/kota Provinsi Lampung periode 2020--2024 berbasis Sistem Informasi Geografis (GIS).
 \end{enumerate}
 
 \section{Batasan Masalah}
-Agar arah penelitian tetap terfokus dan tidak meluas melampaui tujuan yang telah ditetapkan, batasan, asumsi, dan kriteria yang diterapkan dalam penelitian Tugas Akhir ini dirumuskan secara tegas sebagai berikut:
+Agar penelitian ini lebih terarah, ruang lingkup analisis dibatasi pada empat hal berikut:
 \begin{enumerate}
-    \item \textbf{Cakupan Spasial dan Temporal:} Unit analisis dibatasi pada 15 kabupaten/kota di Provinsi Lampung ($N = 15$) selama rentang waktu lima tahun, yaitu periode 2020--2024 ($T = 5$). Struktur data yang dianalisis berupa data panel spasio-temporal seimbang (\textit{balanced panel}) dengan total amatan $N \times T = 15 \times 5 = 75$ unit observasi, tanpa melakukan disagregasi ke tingkat kecamatan mengingat batasan representasi statistik resmi pada survei BPS.
-    \item \textbf{Sumber Data dan Variabel Respons:} Data yang digunakan bersumber dari publikasi sekunder resmi Badan Pusat Statistik \textup{(BPS)} Provinsi Lampung. Variabel respons ($Y$) dibatasi pada jumlah kejadian kejahatan yang dilaporkan secara agregat per kabupaten/kota per tahun, tanpa mengklasifikasikan data ke dalam rincian jenis tindak pidana spesifik.
-    \item \textbf{Variabel Prediktor:} Faktor sosio-ekonomi yang dianalisis dibatasi pada tiga kovariat utama, yaitu Persentase Penduduk Miskin ($X_1$), Tingkat Pengangguran Terbuka ($X_2$), serta Kepadatan Penduduk ($X_3$) yang ditransformasi logaritmik $\ln(X_3)$ dan distandardisasi menjadi nilai $Z$-score ($Z_{\ln(X_3)}$) guna menyamakan skala serta mereduksi kemiringan distribusi data.
-    \item \textbf{Spesifikasi Model dan Inferensi:} Kerangka pemodelan difokuskan pada Regresi Bayesian Binomial Negatif dengan mengintegrasikan efek spasial Besag--York--Molli\'{e} \textup{(BYM)} (komponen terstruktur CAR dan acak tak terstruktur) serta efek tren temporal \textit{Random Walk} Orde 1 \textup{(RW1)} dengan penetapan distribusi \textit{prior} non-informatif.
-    \item \textbf{Evaluasi dan Komputasi:} Evaluasi parameter kovariat dilakukan berdasarkan distribusi \textit{posterior} melalui selang kredibel 95\%, perbandingan model dievaluasi terhadap model Bayesian global (Poisson dan Binomial Negatif tanpa efek spasio-temporal) menggunakan kriteria \textit{Deviance Information Criterion} \textup{(DIC)} dan \textit{Watanabe--Akaike Information Criterion} \textup{(WAIC)}, serta komputasi inferensi diimplementasikan menggunakan bahasa pemrograman R melalui pendekatan \textit{Integrated Nested Laplace Approximation} \textup{(INLA)}.
-\end{enumerate}
-
-\section{Manfaat Penelitian}
-Hasil dari penelitian Tugas Akhir ini diharapkan dapat memberikan kontribusi nyata, baik secara teoretis maupun praktis, sebagai berikut:
-\begin{enumerate}
-    \item \textbf{Manfaat Teoretis (Akademis):} Memberikan kontribusi metodologis dan pengayaan literatur di bidang sains data serta statistika terapan, khususnya mengenai penerapan dan evaluasi kinerja model hierarkis Bayesian Binomial Negatif dengan efek spasial Besag--York--Molli\'{e} \textup{(BYM)} dan efek temporal \textit{Random Walk} Orde 1 \textup{(RW1)} berbasis R-INLA dalam mengoreksi overdispersi berat dan menangani \textit{spatial outlier} pada data estimasi area kecil (\textit{small area estimation}), sekaligus menjadi rujukan empiris dalam kajian kriminologi kuantitatif di Indonesia.
-    
-    \item \textbf{Manfaat Praktis (Aplikatif):} Menyediakan gambaran empiris berbasis data (\textit{data-driven policy}) mengenai faktor determinan sosio-ekonomi kriminalitas bagi Pemerintah Daerah Provinsi Lampung dan Badan Perencanaan Pembangunan Daerah \textup{(Bappeda)}, serta menyajikan estimasi risiko relatif kejahatan bagi Kepolisian Daerah \textup{(Polda)} Provinsi Lampung sebagai bahan pertimbangan strategis dalam penentuan prioritas patroli pengamanan pada wilayah rawan (\textit{hotspot}) secara terukur dan proporsional.
+    \item Data yang digunakan merupakan data panel tahunan jumlah kejadian tindak kejahatan ($Y$) pada tingkat 15 kabupaten/kota di Provinsi Lampung periode 2020--2024 ($n = 75$ observasi).
+    \item Variabel prediktor yang dikaji dibatasi pada tiga faktor sosio-ekonomi, yaitu persentase penduduk miskin ($X_1$), tingkat pengangguran terbuka ($X_2$), dan kepadatan penduduk yang ditransformasi ke dalam Z-score logaritmik ($Z_{\ln(X_3)}$).
+    \item Pemodelan dilakukan menggunakan Regresi Binomial Negatif dalam kerangka hierarkis Bayesian dengan struktur efek spasial Besag--York--Molli\'{e} \textup{(BYM)} dan tren temporal \textit{Random Walk} Orde 1 \textup{(RW1)}.
+    \item Estimasi parameter dan inferensi posterior dilakukan menggunakan pendekatan komputasi deterministik \textit{Integrated Nested Laplace Approximation} \textup{(R-INLA)}.
 \end{enumerate}

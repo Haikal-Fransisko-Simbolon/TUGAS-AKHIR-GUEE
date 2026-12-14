@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.12.14)  14 DEC 2026 04:57
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.12.14)  15 DEC 2026 05:12
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1090,7 +1090,7 @@ LaTeX Font Info:    Trying to load font information for T1+ptm on input line 15.
  (C:\Users\haika\AppData\Local\Programs\MiKTeX\tex/latex/psnfss\t1ptm.fd
 File: t1ptm.fd 2001/06/04 font definitions for T1/ptm.
 )
-<gambar/itera-logo.png, id=279, 114.9093pt x 139.722pt>
+<gambar/itera-logo.png, id=275, 114.9093pt x 139.722pt>
 File: gambar/itera-logo.png Graphic file (type png)
 <use gambar/itera-logo.png>
 Package pdftex.def Info: gambar/itera-logo.png  used on input line 15.
@@ -1138,7 +1138,7 @@ LaTeX Font Info:    Trying to load font information for TS1+txr on input line 26
  (C:\Users\haika\AppData\Local\Programs\MiKTeX\tex/latex/txfonts\ts1txr.fd
 File: ts1txr.fd 2000/12/15 v3.1
 )
-<gambar/sample-photo.jpg, id=292, 355.3275pt x 473.77pt>
+<gambar/sample-photo.jpg, id=288, 355.3275pt x 473.77pt>
 File: gambar/sample-photo.jpg Graphic file (type jpg)
 <use gambar/sample-photo.jpg>
 Package pdftex.def Info: gambar/sample-photo.jpg  used on input line 26.
@@ -1348,161 +1348,193 @@ LaTeX Warning: Citation '10' on page 3 undefined on input line 16.
 
 LaTeX Warning: Citation '15' on page 3 undefined on input line 16.
 
-[3] [4] [5] [6]) [7]
+[3] [4]) [5]
 \openout2 = `bab/2-tinjauan-pustaka.aux'.
 
  (bab/2-tinjauan-pustaka.tex
 BAB II.
 
-LaTeX Warning: Citation '7' on page 8 undefined on input line 5.
+LaTeX Warning: Citation '7' on page 6 undefined on input line 5.
 
 
-LaTeX Warning: Citation '8' on page 8 undefined on input line 5.
+LaTeX Warning: Citation '8' on page 6 undefined on input line 5.
 
 
-LaTeX Warning: Citation '9' on page 8 undefined on input line 5.
+LaTeX Warning: Citation '9' on page 6 undefined on input line 5.
 
 
-LaTeX Warning: Citation '11' on page 8 undefined on input line 7.
+LaTeX Warning: Citation '25' on page 6 undefined on input line 7.
 
 
-LaTeX Warning: Citation '16' on page 8 undefined on input line 7.
+LaTeX Warning: Citation '19' on page 6 undefined on input line 7.
 
 
-LaTeX Warning: Citation '23' on page 8 undefined on input line 7.
+LaTeX Warning: Citation '24' on page 6 undefined on input line 7.
 
 
-LaTeX Warning: Citation '10' on page 8 undefined on input line 7.
+LaTeX Warning: Citation '21' on page 6 undefined on input line 7.
 
 
-LaTeX Warning: Citation '13' on page 8 undefined on input line 7.
+LaTeX Warning: Citation '26' on page 6 undefined on input line 7.
 
 
-LaTeX Warning: Citation '15' on page 8 undefined on input line 7.
+LaTeX Warning: Citation '28' on page 6 undefined on input line 7.
 
-
-LaTeX Warning: Citation '24' on page 8 undefined on input line 7.
-
-
-LaTeX Warning: Citation '14' on page 8 undefined on input line 7.
-
-
-LaTeX Warning: Citation '15' on page 8 undefined on input line 7.
-
-[8
+[6
 
 
 
 
 ]
+
+LaTeX Warning: Citation '23' on page 7 undefined on input line 9.
+
+
+LaTeX Warning: Citation '20' on page 7 undefined on input line 9.
+
+
+LaTeX Warning: Citation '6' on page 7 undefined on input line 11.
+
+
+LaTeX Warning: Citation '22' on page 7 undefined on input line 11.
+
+
+LaTeX Warning: Citation '5' on page 7 undefined on input line 11.
+
+
+LaTeX Warning: Citation '29' on page 7 undefined on input line 11.
+
+
+LaTeX Warning: Citation '27' on page 7 undefined on input line 11.
+
+[7]
 LaTeX Font Info:    Font shape `T1/txr/b/n' in size <9> not available
-(Font)              Font shape `T1/txr/bx/n' tried instead on input line 14.
+(Font)              Font shape `T1/txr/bx/n' tried instead on input line 18.
 LaTeX Font Info:    Font shape `T1/txr/b/n' in size <10> not available
-(Font)              Font shape `T1/txr/bx/n' tried instead on input line 26.
+(Font)              Font shape `T1/txr/bx/n' tried instead on input line 34.
 
 
-LaTeX Warning: Citation '19' on page 9 undefined on input line 26.
+LaTeX Warning: Citation '25' on page 8 undefined on input line 34.
 
 
-LaTeX Warning: Citation '20' on page 9 undefined on input line 26.
+LaTeX Warning: Citation '19' on page 8 undefined on input line 34.
 
 
-LaTeX Warning: Citation '21' on page 9 undefined on input line 26.
+LaTeX Warning: Citation '20' on page 8 undefined on input line 34.
 
 
-LaTeX Warning: Citation '22' on page 9 undefined on input line 26.
-
-[9]
-
-LaTeX Warning: Citation '16' on page 10 undefined on input line 34.
+LaTeX Warning: Citation '26' on page 8 undefined on input line 34.
 
 
-LaTeX Warning: Citation '11' on page 10 undefined on input line 47.
+LaTeX Warning: Citation '21' on page 8 undefined on input line 34.
 
 
-LaTeX Warning: Citation '16' on page 10 undefined on input line 47.
+LaTeX Warning: Citation '22' on page 8 undefined on input line 34.
+
+
+LaTeX Warning: Citation '28' on page 8 undefined on input line 34.
+
+
+LaTeX Warning: Citation '29' on page 8 undefined on input line 34.
+
+
+Overfull \hbox (2.96353pt too wide) in paragraph at lines 34--34
+\T1/txr/bx/n/10 Ka-bu-pa-ten/Kota
+ []
+
+[8] [9]
+
+LaTeX Warning: Citation '16' on page 10 undefined on input line 44.
 
 [10]
 
-LaTeX Warning: Citation '10' on page 11 undefined on input line 62.
+LaTeX Warning: Citation '11' on page 11 undefined on input line 57.
 
 
-LaTeX Warning: Citation '16' on page 11 undefined on input line 62.
+LaTeX Warning: Citation '16' on page 11 undefined on input line 57.
+
+
+LaTeX Warning: Citation '10' on page 11 undefined on input line 72.
+
+
+LaTeX Warning: Citation '16' on page 11 undefined on input line 72.
 
 [11] [12] [13] [14]
 LaTeX Font Info:    Font shape `U/lasy/b/n' in size <7.69997> not available
-(Font)              Font shape `U/lasy/m/n' tried instead on input line 153.
+(Font)              Font shape `U/lasy/m/n' tried instead on input line 163.
 LaTeX Font Info:    Font shape `U/lasy/b/n' in size <5.5> not available
-(Font)              Font shape `U/lasy/m/n' tried instead on input line 153.
+(Font)              Font shape `U/lasy/m/n' tried instead on input line 163.
 
 
 LaTeX Font Warning: Font shape `U/lasy/m/n' in size <5.5> not available
-(Font)              size <5> substituted on input line 153.
+(Font)              size <5> substituted on input line 163.
 
 LaTeX Font Info:    Font shape `TS1/txr/b/n' in size <11> not available
-(Font)              Font shape `TS1/txr/bx/n' tried instead on input line 153.
+(Font)              Font shape `TS1/txr/bx/n' tried instead on input line 163.
 LaTeX Font Info:    Font shape `TS1/txr/b/n' in size <7.69997> not available
-(Font)              Font shape `TS1/txr/bx/n' tried instead on input line 153.
+(Font)              Font shape `TS1/txr/bx/n' tried instead on input line 163.
 LaTeX Font Info:    Font shape `TS1/txr/b/n' in size <5.5> not available
-(Font)              Font shape `TS1/txr/bx/n' tried instead on input line 153.
+(Font)              Font shape `TS1/txr/bx/n' tried instead on input line 163.
 
-LaTeX Warning: Citation '11' on page 15 undefined on input line 155.
-
-
-LaTeX Warning: Citation '16' on page 15 undefined on input line 155.
-
-[15]
-
-LaTeX Warning: Citation '13' on page 16 undefined on input line 192.
+LaTeX Warning: Citation '11' on page 15 undefined on input line 165.
 
 
-LaTeX Warning: Citation '15' on page 16 undefined on input line 192.
+LaTeX Warning: Citation '16' on page 15 undefined on input line 165.
 
-[16]
+[15] [16]
 
-LaTeX Warning: Citation '10' on page 17 undefined on input line 212.
+LaTeX Warning: Citation '13' on page 17 undefined on input line 202.
 
 
-LaTeX Warning: Citation '15' on page 17 undefined on input line 212.
+LaTeX Warning: Citation '15' on page 17 undefined on input line 202.
 
-[17] [18]
+[17]
 
-LaTeX Warning: Citation '14' on page 19 undefined on input line 247.
+LaTeX Warning: Citation '10' on page 18 undefined on input line 222.
+
+
+LaTeX Warning: Citation '15' on page 18 undefined on input line 222.
+
+[18]
+
+LaTeX Warning: Citation '14' on page 19 undefined on input line 257.
 
 [19]
 
-LaTeX Warning: Citation '14' on page 20 undefined on input line 273.
+LaTeX Warning: Citation '14' on page 20 undefined on input line 283.
+
+[20]
+
+LaTeX Warning: Citation '14' on page 21 undefined on input line 299.
 
 
-LaTeX Warning: Citation '14' on page 20 undefined on input line 289.
+LaTeX Warning: Citation '15' on page 21 undefined on input line 299.
+
+[21]
+
+LaTeX Warning: Citation '15' on page 22 undefined on input line 320.
 
 
-LaTeX Warning: Citation '15' on page 20 undefined on input line 289.
-
-[20] [21]
-
-LaTeX Warning: Citation '15' on page 22 undefined on input line 310.
-
-
-LaTeX Warning: Citation '17' on page 22 undefined on input line 310.
-
-
-LaTeX Warning: Citation '15' on page 22 undefined on input line 325.
-
-
-LaTeX Warning: Citation '18' on page 22 undefined on input line 325.
+LaTeX Warning: Citation '17' on page 22 undefined on input line 320.
 
 [22]
 
-LaTeX Warning: Citation '7' on page 23 undefined on input line 347.
+LaTeX Warning: Citation '15' on page 23 undefined on input line 335.
 
 
-LaTeX Warning: Citation '8' on page 23 undefined on input line 347.
+LaTeX Warning: Citation '18' on page 23 undefined on input line 335.
+
+[23]
+
+LaTeX Warning: Citation '7' on page 24 undefined on input line 357.
 
 
-LaTeX Warning: Citation '9' on page 23 undefined on input line 347.
+LaTeX Warning: Citation '8' on page 24 undefined on input line 357.
 
-) [23] [24]
+
+LaTeX Warning: Citation '9' on page 24 undefined on input line 357.
+
+) [24]
 \openout2 = `bab/3-metodologi-penelitian.aux'.
 
  (bab/3-metodologi-penelitian.tex
@@ -1513,7 +1545,7 @@ BAB III.
 
 
 ] [26]
-<gambar/contoh-gambar-miring.png, id=665, 666.23906pt x 421.575pt>
+<gambar/contoh-gambar-miring.png, id=657, 666.23906pt x 421.575pt>
 File: gambar/contoh-gambar-miring.png Graphic file (type png)
 <use gambar/contoh-gambar-miring.png>
 Package pdftex.def Info: gambar/contoh-gambar-miring.png  used on input line 58.
@@ -1628,7 +1660,7 @@ LaTeX Warning: There were undefined references.
 LaTeX Warning: There were multiply-defined labels.
 
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: 4137EB3F5A946193290323542244A7E9;11120.
+(rerunfilecheck)             Checksum: 0B878C9EB3A14CD3397661F66000F1D3;10968.
 
 Package biblatex Warning: Please (re)run Biber on the file:
 (biblatex)                main
@@ -1639,17 +1671,17 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 28744 strings out of 467871
- 488100 string characters out of 5418375
- 1534060 words of memory out of 5000000
- 56606 multiletter control sequences out of 15000+600000
+ 28739 strings out of 467871
+ 488051 string characters out of 5418375
+ 1534088 words of memory out of 5000000
+ 56605 multiletter control sequences out of 15000+600000
  739851 words of font info for 248 fonts, out of 8000000 for 9000
  1344 hyphenation exceptions out of 8191
- 81i,19n,97p,1804b,2241s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 81i,19n,97p,1843b,2241s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/haika/AppData/Local/Programs/MiKTeX/fonts/type1/public/txfonts/rtcxr.pfb><C:/Users/haika/AppData/Local/Programs/MiKTeX/fonts/type1/public/txfonts/rtxb.pfb><C:/Users/haika/AppData/Local/Programs/MiKTeX/fonts/type1/public/txfonts/rtxbmi.pfb><C:/Users/haika/AppData/Local/Programs/MiKTeX/fonts/type1/public/txfonts/rtxi.pfb><C:/Users/haika/AppData/Local/Programs/MiKTeX/fonts/type1/public/txfonts/rtxmi.pfb><C:/Users/haika/AppData/Local/Programs/MiKTeX/fonts/type1/public/txfonts/rtxr.pfb><C:/Users/haika/AppData/Local/Programs/MiKTeX/fonts/type1/public/txfonts/t1xtt.pfb><C:/Users/haika/AppData/Local/Programs/MiKTeX/fonts/type1/public/txfonts/txex.pfb><C:/Users/haika/AppData/Local/Programs/MiKTeX/fonts/type1/public/txfonts/txsy.pfb><C:/Users/haika/AppData/Local/Programs/MiKTeX/fonts/type1/public/txfonts/txsyc.pfb><C:/Users/haika/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmb8a.pfb><C:/Users/haika/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmbi8a.pfb><C:/Users/haika/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmr8a.pfb><C:/Users/haika/AppData/Local/Programs/MiKTeX/fonts/type1/urw/times/utmri8a.pfb>
-Output written on main.pdf (55 pages, 710303 bytes).
+Output written on main.pdf (55 pages, 710621 bytes).
 PDF statistics:
- 922 PDF objects out of 1000 (max. 8388607)
- 272 named destinations out of 1000 (max. 500000)
- 568 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 913 PDF objects out of 1000 (max. 8388607)
+ 268 named destinations out of 1000 (max. 500000)
+ 560 words of extra memory for PDF output out of 10000 (max. 10000000)
 
