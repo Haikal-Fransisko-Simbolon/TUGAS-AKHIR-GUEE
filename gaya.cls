@@ -86,8 +86,14 @@
 \ProcessOptions
 
 \usepackage[autostyle=false]{csquotes}
-\usepackage[bibencoding=auto, backend=biber, style=ieee, language=english, doi=false, isbn=false]{biblatex}
-\DeclareLanguageMapping{english}{bahasa}
+\usepackage[
+  bibencoding=auto,
+  backend=biber,
+  style=numeric-comp,
+  sorting=none,
+  doi=false,
+  isbn=false
+]{biblatex}
 \addbibresource{pustaka/pustaka.bib}
 
 %------------------------------------------------------------
